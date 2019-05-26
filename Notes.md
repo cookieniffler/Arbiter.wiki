@@ -1,0 +1,1 @@
+* In order to add WebGL support (HTML5), the code has to be compiled using [emscripten](https://emscripten.org/) SDK. The code will be similar to GL ES.
